@@ -1,0 +1,27 @@
+# LexForge Build Roadmap
+
+- [x] Enable Lovable Cloud, configure Email + Google + Lovable auth, create private `corpus-documents` storage bucket
+- [ ] Apply PostgreSQL schema with FTS, RLS, GRANTs, and profiles trigger
+- [ ] Generate AI Gateway Gemini types and build backend services:
+  - [ ] Document ingestion, section detection, chunking & FTS indexing
+  - [ ] Strict Citation Verification Engine (deterministic exact-text matching)
+  - [ ] Mandatory Rights Protection Engine
+  - [ ] 8-Agent Regulatory Analysis Pipeline (Gemini via AI Gateway + transparent deterministic fallback)
+  - [ ] Regulatory Amendment Simulator (preserves originals, creates simulated versions, diffs)
+  - [ ] Interactive Demo loader (authentic-style demonstration statutory corpus & sample cross-border scenario clearly marked DEMO)
+- [ ] Design System (`src/styles.css`, fonts, LexForge scales+nodes SVG emblem, dark navy `#101B33` & electric blue `#3867E8`)
+- [ ] Public Landing Page (`/`), Auth (`/auth`), Password Reset (`/reset-password`), Auth Callback (`/auth/callback`)
+- [ ] Authenticated Workspace Layout (`src/routes/_authenticated/route.tsx`) with 11-module sidebar, global search, notifications, mode/service status, user profile
+- [ ] Module 1: Overview Dashboard (DB-driven metrics, charts, recent activity, quick actions, disclaimer)
+- [ ] Module 2: New Analysis (5-step wizard + live agent activity tracker)
+- [ ] Module 3: Regulatory Corpus Management (PDF/DOCX/TXT/CSV upload + manual entry, FTS search, source viewer with highlighted passages, reprocess, delete)
+- [ ] Module 4: Formal Conflict Matrix (22-field records, filters, side-by-side statutory viewer)
+- [ ] Module 5: Architecture Studio (React Flow interactive canvas, evidence-linked controls, regeneration & version comparison)
+- [ ] Module 6: Compliance Policy Generator (all 18 required sections, version comparison, PDF & structured download)
+- [ ] Module 7: Regulatory Amendment Simulator (impact workflow, before/after comparison)
+- [ ] Module 8: Analysis History (versioning & detail inspection)
+- [ ] Module 9: Mandatory Rights Registry (`MANDATORY RIGHTS PROTECTION: ACTIVE`)
+- [ ] Module 10: Reports (PDF & structured compliance report export center)
+- [ ] Module 11: Settings (user profile, operating mode, citation guardrails, service health)
+- [ ] Unit tests for citation verification, conflict classification, mandatory rights protection, and document sectioning
+- [ ] End-to-end verification in Playwright + build-errors check + git commit
